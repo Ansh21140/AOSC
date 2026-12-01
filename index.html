@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GrowthPulse | Data-Driven Digital Marketing & Performance Agency</title>
+  <meta name="description" content="Scale your business with data-driven SEO, PPC, conversion rate optimization, and ROI-focused digital marketing strategies.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation Header -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="brand-logo">
+        <span class="logo-icon">⚡</span>
+        <span>Growth<span class="text-gradient">Pulse</span></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#calculator" class="nav-link">ROI Calculator</a>
+        <a href="#case-studies" class="nav-link">Case Studies</a>
+        <a href="#audit" class="nav-link">Free Audit</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#contact" class="nav-btn-mobile">Schedule Strategy Call</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#audit" class="btn btn-secondary nav-btn-desktop">Instant Audit</a>
+        <a href="#contact" class="btn btn-primary nav-btn-desktop">Let's Talk</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge-pill">
+            <span class="pill-dot"></span>
+            <span>Proven Performance Marketing • 4.9/5 Rating</span>
+          </div>
+          <h1 class="hero-title">
+            Turn Clicks Into <span class="text-gradient">Predictable Revenue</span> & Scalable Growth
+          </h1>
+          <p class="hero-subtitle">
+            We engineer high-converting digital marketing campaigns across Google, Meta, SEO, and CRO. Stop burning ad budget—start scaling profit with mathematical precision.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#calculator" class="btn btn-primary btn-lg">Calculate Your ROI</a>
+            <a href="#case-studies" class="btn btn-secondary btn-lg">View Client Results</a>
+          </div>
+
+          <div class="hero-proof">
+            <div class="client-avatars">
+              <span class="avatar">👨‍💼</span>
+              <span class="avatar">👩‍💻</span>
+              <span class="avatar">🧑‍🔬</span>
+              <span class="avatar">👨‍💻</span>
+            </div>
+            <p><strong>150+ Brands</strong> scaled across eCommerce, SaaS & B2B</p>
+          </div>
+        </div>
+
+        <div class="hero-card-wrapper">
+          <div class="dashboard-preview-card glass-panel">
+            <div class="card-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="card-title">Live Performance Dashboard</span>
+            </div>
+            <div class="metrics-grid">
+              <div class="metric-box">
+                <span class="metric-label">Monthly Ad Spend</span>
+                <span class="metric-val">$128,450</span>
+                <span class="metric-trend up">+32% MoM</span>
+              </div>
+              <div class="metric-box highlight">
+                <span class="metric-label">Client Revenue</span>
+                <span class="metric-val text-gradient">$684,200</span>
+                <span class="metric-trend up">ROAS: 5.32x</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-label">Conversion Rate</span>
+                <span class="metric-val">4.85%</span>
+                <span class="metric-trend up">+1.4% vs Industry</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-label">Cost Per Acquisition</span>
+                <span class="metric-val">$18.40</span>
+                <span class="metric-trend down">-24% CAC</span>
+              </div>
+            </div>
+            <div class="chart-mock">
+              <div class="bar-col" style="--h: 45%;"><span>Jan</span></div>
+              <div class="bar-col" style="--h: 60%;"><span>Feb</span></div>
+              <div class="bar-col" style="--h: 55%;"><span>Mar</span></div>
+              <div class="bar-col" style="--h: 75%;"><span>Apr</span></div>
+              <div class="bar-col" style="--h: 92%;"><span>May</span></div>
+              <div class="bar-col active" style="--h: 100%;"><span>Jun</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Numbers / Social Proof Counter -->
+    <section class="stats-ribbon">
+      <div class="container stats-container">
+        <div class="stat-item">
+          <h2 class="stat-number" data-target="340" data-suffix="%">0%</h2>
+          <p class="stat-desc">Average Client ROI</p>
+        </div>
+        <div class="stat-item">
+          <h2 class="stat-number" data-target="48" data-prefix="$" data-suffix="M+">$0M+</h2>
+          <p class="stat-desc">Client Revenue Generated</p>
+        </div>
+        <div class="stat-item">
+          <h2 class="stat-number" data-target="180" data-suffix="+">0+</h2>
+          <p class="stat-desc">Global Campaigns Launched</p>
+        </div>
+        <div class="stat-item">
+          <h2 class="stat-number" data-target="98" data-suffix="%">0%</h2>
+          <p class="stat-desc">Quarterly Client Retention</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Services Section -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Full-Funnel Capabilities</span>
+          <h2 class="section-title">Marketing Channels Engineered for Revenue</h2>
+          <p class="section-subtitle">We don't sell vanity metrics like impressions or clicks. We build high-converting growth systems.</p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card glass-panel">
+            <div class="service-icon">🎯</div>
+            <h3>PPC & Performance Media</h3>
+            <p>Granular Google Ads, Meta Ads, YouTube, and TikTok campaigns focused on profitable Customer Acquisition Cost (CAC) and ROAS.</p>
+            <ul class="service-list">
+              <li>Search, Shopping & PMax Campaigns</li>
+              <li>Meta Retargeting & Lookalikes</li>
+              <li>A/B Tested Ad Creatives & Copy</li>
+            </ul>
+          </div>
+
+          <div class="service-card glass-panel">
+            <div class="service-icon">🔍</div>
+            <h3>Organic SEO & Content Engines</h3>
+            <p>Dominant organic rankings through deep technical optimization, high-intent keyword mapping, and authority content distribution.</p>
+            <ul class="service-list">
+              <li>Technical SEO Audits & Core Web Vitals</li>
+              <li>Intent-driven Topic Clusters</li>
+              <li>Tier-1 Link Building & Digital PR</li>
+            </ul>
+          </div>
+
+          <div class="service-card glass-panel">
+            <div class="service-icon">📈</div>
+            <h3>Conversion Rate Optimization (CRO)</h3>
+            <p>Turn existing traffic into paying clients with behavioral UX analysis, hypothesis-driven A/B testing, and friction-less funnels.</p>
+            <ul class="service-list">
+              <li>Heatmap & Drop-off Funnel Analysis</li>
+              <li>Landing Page Redesigns</li>
+              <li>Checkout & Signup Optimization</li>
+            </ul>
+          </div>
+
+          <div class="service-card glass-panel">
+            <div class="service-icon">✉️</div>
+            <h3>Retention & Email Automation</h3>
+            <p>Automated lifecycle funnels in Klaviyo, HubSpot, and Customer.io that nurture leads and maximize Customer Lifetime Value (LTV).</p>
+            <ul class="service-list">
+              <li>Abandonment & Welcome Workflows</li>
+              <li>VIP Customer Segmentation</li>
+              <li>Predictive Re-order Automations</li>
+            </ul>
+          </div>
+
+          <div class="service-card glass-panel">
+            <div class="service-icon">📊</div>
+            <h3>Attribution & Analytics Setup</h3>
+            <p>Fix messy tracking with Server-Side GTM, GA4 custom events, offline conversion tracking, and accurate multi-touch attribution models.</p>
+            <ul class="service-list">
+              <li>GA4 & Server-Side CAPI Implementation</li>
+              <li>Custom Executive Dashboards (Looker)</li>
+              <li>Clean First-Party Data Capture</li>
+            </ul>
+          </div>
+
+          <div class="service-card glass-panel">
+            <div class="service-icon">💡</div>
+            <h3>Brand Strategy & Creative Ops</h3>
+            <p>Compelling direct-response ad angles, high-fidelity landing page wireframes, and video hooks engineered to stop the scroll.</p>
+            <ul class="service-list">
+              <li>UGC & Direct-Response Video Hooks</li>
+              <li>High-converting Landing Page Designs</li>
+              <li>Offer Structuring & Positioning</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Marketing ROI Calculator -->
+    <section class="section calculator-section" id="calculator">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Interactive Planning Tool</span>
+          <h2 class="section-title">Digital Marketing ROI & ROAS Calculator</h2>
+          <p class="section-subtitle">Adjust your ad spend, traffic assumptions, and conversion rates to simulate your expected revenue and profit.</p>
+        </div>
+
+        <div class="calculator-container glass-panel">
+          <div class="calc-inputs-column">
+            <div class="calc-group">
+              <div class="calc-label-row">
+                <label for="adSpend">Monthly Ad Spend ($)</label>
+                <span class="calc-val-display" id="adSpendDisplay">$5,000</span>
+              </div>
+              <input type="range" id="adSpend" min="1000" max="100000" step="500" value="5000">
+            </div>
+
+            <div class="calc-group">
+              <div class="calc-label-row">
+                <label for="cpc">Average Cost Per Click (CPC in $)</label>
+                <span class="calc-val-display" id="cpcDisplay">$1.50</span>
+              </div>
+              <input type="range" id="cpc" min="0.20" max="10.00" step="0.10" value="1.50">
+            </div>
+
+            <div class="calc-group">
+              <div class="calc-label-row">
+                <label for="cvr">Landing Page Conversion Rate (%)</label>
+                <span class="calc-val-display" id="cvrDisplay">3.0%</span>
+              </div>
+              <input type="range" id="cvr" min="0.5" max="15.0" step="0.1" value="3.0">
+            </div>
+
+            <div class="calc-group">
+              <div class="calc-label-row">
+                <label for="aov">Average Order / Deal Value ($)</label>
+                <span class="calc-val-display" id="aovDisplay">$150</span>
+              </div>
+              <input type="range" id="aov" min="20" max="2500" step="10" value="150">
+            </div>
+
+            <button class="btn btn-secondary btn-block" id="resetCalcBtn">Reset to Benchmarks</button>
+          </div>
+
+          <div class="calc-results-column">
+            <div class="results-badge" id="roasStatusBadge">Health: Profitable Scaling</div>
+
+            <div class="results-grid">
+              <div class="result-box">
+                <span class="res-label">Estimated Monthly Traffic</span>
+                <span class="res-val" id="resClicks">3,333</span>
+                <span class="res-sub">Targeted Visitors</span>
+              </div>
+              <div class="result-box">
+                <span class="res-label">New Customers / Leads</span>
+                <span class="res-val" id="resConversions">100</span>
+                <span class="res-sub" id="resCac">CAC: $50.00</span>
+              </div>
+              <div class="result-box highlight-revenue">
+                <span class="res-label">Projected Gross Revenue</span>
+                <span class="res-val text-gradient" id="resRevenue">$15,000</span>
+                <span class="res-sub">From campaign traffic</span>
+              </div>
+              <div class="result-box">
+                <span class="res-label">Net Profit (Post Ad-Spend)</span>
+                <span class="res-val" id="resProfit">$10,000</span>
+                <span class="res-sub" id="resRoi">ROI: 200%</span>
+              </div>
+            </div>
+
+            <div class="roas-meter-wrapper">
+              <div class="roas-meter-label">
+                <span>Calculated ROAS</span>
+                <strong id="resRoas">3.00x</strong>
+              </div>
+              <div class="meter-track">
+                <div class="meter-bar" id="roasBar" style="width: 60%;"></div>
+              </div>
+              <p class="calc-footnote">
+                💡 <em>Pro tip:</em> Improving conversion rate from 3% to 4% on this budget increases revenue by an additional <span id="resOpportunity">$5,000/mo</span> without spending an extra dollar on ads.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Studies / Filterable Portfolio -->
+    <section class="section" id="case-studies">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Real Case Studies</span>
+          <h2 class="section-title">Measurable Outcomes We Deliver</h2>
+          <p class="section-subtitle">Filter by channel to explore how our data-driven growth strategies unlock exponential returns.</p>
+        </div>
+
+        <div class="filter-controls">
+          <button class="filter-btn active" data-filter="all">All Campaigns</button>
+          <button class="filter-btn" data-filter="ppc">Paid Ads (PPC)</button>
+          <button class="filter-btn" data-filter="seo">SEO & Content</button>
+          <button class="filter-btn" data-filter="cro">CRO & Funnels</button>
+        </div>
+
+        <div class="case-grid" id="caseStudiesGrid">
+          <!-- Case 1 -->
+          <div class="case-card glass-panel" data-category="ppc">
+            <div class="case-tag">PPC • Google Ads</div>
+            <h3>Nordic Lifestyle Goods (DTC eCommerce)</h3>
+            <p>Restructured ad spend across Google Shopping and Meta advantage+ campaigns, eliminating waste on low-margin products.</p>
+            <div class="case-kpi">
+              <div>
+                <strong>+412%</strong>
+                <span>Revenue Scale</span>
+              </div>
+              <div>
+                <strong>5.8x</strong>
+                <span>Blended ROAS</span>
+              </div>
+              <div>
+                <strong>-34%</strong>
+                <span>Cost Per Purchase</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Case 2 -->
+          <div class="case-card glass-panel" data-category="seo">
+            <div class="case-tag">SEO • Organic Growth</div>
+            <h3>CloudDesk B2B SaaS</h3>
+            <p>Executed high-intent programmatic SEO topic clusters and optimized technical core web vitals, capturing prime category keywords.</p>
+            <div class="case-kpi">
+              <div>
+                <strong>+680%</strong>
+                <span>Organic Inflow</span>
+              </div>
+              <div>
+                <strong>2,400+</strong>
+                <span>MQLs / Month</span>
+              </div>
+              <div>
+                <strong>$0</strong>
+                <span>Ongoing Ad Cost</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Case 3 -->
+          <div class="case-card glass-panel" data-category="cro">
+            <div class="case-tag">CRO • A/B Testing</div>
+            <h3>FinEdge Wealth App</h3>
+            <p>Redesigned mobile sign-up flow, removed redundant form barriers, and implemented social proof badges during onboarding.</p>
+            <div class="case-kpi">
+              <div>
+                <strong>+73%</strong>
+                <span>Checkout Conversion</span>
+              </div>
+              <div>
+                <strong>+$2.1M</strong>
+                <span>Annualized Value</span>
+              </div>
+              <div>
+                <strong>99.4%</strong>
+                <span>Statistical Confidence</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Case 4 -->
+          <div class="case-card glass-panel" data-category="ppc">
+            <div class="case-tag">PPC • Meta Ads</div>
+            <h3>Lumina Home Automation</h3>
+            <p>Combined creative testing with UGC video hooks and lookalike segmentation to lower customer acquisition barriers.</p>
+            <div class="case-kpi">
+              <div>
+                <strong>3.9x</strong>
+                <span>Meta Ad ROAS</span>
+              </div>
+              <div>
+                <strong>-42%</strong>
+                <span>Cost Per Lead</span>
+              </div>
+              <div>
+                <strong>$820k</strong>
+                <span>Quarterly Sales</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Case 5 -->
+          <div class="case-card glass-panel" data-category="seo">
+            <div class="case-tag">SEO • Authority PR</div>
+            <h3>Aura Health Supplements</h3>
+            <p>Built medical review content hubs and tier-1 publication backlinks to achieve #1 rankings for high-intent search terms.</p>
+            <div class="case-kpi">
+              <div>
+                <strong>+240%</strong>
+                <span>Organic Revenue</span>
+              </div>
+              <div>
+                <strong>Top 3</strong>
+                <span>For 85 Core Keywords</span>
+              </div>
+              <div>
+                <strong>1.4M</strong>
+                <span>Annual Impressions</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Case 6 -->
+          <div class="case-card glass-panel" data-category="cro">
+            <div class="case-tag">CRO • Pricing Optimization</div>
+            <h3>LearnStream Edu-Tech</h3>
+            <p>A/B tested annual vs monthly billing layout, optimized bundle pricing, and introduced exit-intent recovery offers.</p>
+            <div class="case-kpi">
+              <div>
+                <strong>+52%</strong>
+                <span>Annual Plan Opt-ins</span>
+              </div>
+              <div>
+                <strong>+28%</strong>
+                <span>LTV Expansion</span>
+              </div>
+              <div>
+                <strong>4.2x</strong>
+                <span>Program ROI</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instant Digital Marketing Audit Tool -->
+    <section class="section audit-section" id="audit">
+      <div class="container">
+        <div class="audit-box glass-panel">
+          <div class="audit-intro">
+            <span class="section-tag">Interactive Website Diagnostic</span>
+            <h2>Run a Free 60-Second Digital Marketing Health Check</h2>
+            <p>Enter your website domain and primary goal. Our algorithm analyzes high-impact growth levers and generates an instant diagnostic report.</p>
+          </div>
+
+          <form id="auditForm" class="audit-form">
+            <div class="form-row">
+              <div class="input-field">
+                <label for="auditUrl">Website URL</label>
+                <input type="text" id="auditUrl" placeholder="e.g., yourcompany.com" required>
+              </div>
+              <div class="input-field">
+                <label for="auditIndustry">Business Category</label>
+                <select id="auditIndustry" required>
+                  <option value="ecommerce">E-Commerce & DTC</option>
+                  <option value="saas">B2B SaaS / Software</option>
+                  <option value="local">Professional Services / Agency</option>
+                  <option value="leadgen">High-Ticket Lead Gen</option>
+                </select>
+              </div>
+              <div class="input-field">
+                <label for="auditGoal">Primary Priority</label>
+                <select id="auditGoal" required>
+                  <option value="scale">Scale Ad Spend with Higher ROAS</option>
+                  <option value="seo">Grow Consistent Organic Traffic</option>
+                  <option value="cro">Improve Conversion Rate on Current Traffic</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg" id="auditSubmitBtn">
+              <span>Run Diagnostic Analysis</span>
+            </button>
+          </form>
+
+          <!-- Audit Result Output Container -->
+          <div id="auditResultOutput" class="audit-results-container hidden">
+            <div class="audit-header-res">
+              <div class="audit-score-circle">
+                <span class="score-number" id="auditScoreNum">74</span>
+                <span class="score-label">Health Score</span>
+              </div>
+              <div class="audit-summary-res">
+                <h3 id="auditResultTitle">Growth Diagnostics for: <span id="auditTargetDomain"></span></h3>
+                <p id="auditResultDesc">We identified 3 critical revenue bottlenecks holding back your conversion efficiency.</p>
+              </div>
+            </div>
+
+            <div class="audit-checklist-grid" id="auditChecklist">
+              <!-- Dynamically populated via JS -->
+            </div>
+
+            <div class="audit-cta-footer">
+              <p>Ready to execute these fixes? Book an in-depth walkthrough with our principal strategist.</p>
+              <a href="#contact" class="btn btn-primary">Claim Free Strategy Session</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transparent Pricing / Retainers -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Clear Investment</span>
+          <h2 class="section-title">Transparent Growth Partnerships</h2>
+          <p class="section-subtitle">No long-term locks. Month-to-month contracts backed by performance benchmarks.</p>
+          
+          <div class="billing-toggle">
+            <span class="billing-opt active" id="btnMonthly">Monthly</span>
+            <label class="switch">
+              <input type="checkbox" id="billingSwitch">
+              <span class="slider"></span>
+            </label>
+            <span class="billing-opt" id="btnQuarterly">Quarterly <span class="discount-badge">Save 15%</span></span>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Tier 1 -->
+          <div class="pricing-card glass-panel">
+            <div class="tier-name">Foundation Growth</div>
+            <p class="tier-desc">Ideal for emerging brands ready to validate and scale their primary acquisition channel.</p>
+            <div class="price-wrap">
+              <span class="currency">$</span>
+              <span class="price-val" data-monthly="2500" data-quarterly="2125">2,500</span>
+              <span class="period">/ month</span>
+            </div>
+            <ul class="pricing-features">
+              <li>✓ Single Ad Channel (Google or Meta)</li>
+              <li>✓ Up to $15k/mo ad spend management</li>
+              <li>✓ Bi-weekly creative testing & copy</li>
+              <li>✓ Full GA4 tracking & attribution audit</li>
+              <li>✓ Bi-weekly sprint calls</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary btn-block">Get Started</a>
+          </div>
+
+          <!-- Tier 2 (Popular) -->
+          <div class="pricing-card glass-panel popular">
+            <div class="popular-ribbon">Most Popular</div>
+            <div class="tier-name">Omnichannel Scale</div>
+            <p class="tier-desc">Designed for scaling businesses seeking aggressive multi-channel market dominance.</p>
+            <div class="price-wrap">
+              <span class="currency">$</span>
+              <span class="price-val" data-monthly="4900" data-quarterly="4165">4,900</span>
+              <span class="period">/ month</span>
+            </div>
+            <ul class="pricing-features">
+              <li>✓ Multi-channel PPC (Google + Meta + YouTube)</li>
+              <li>✓ Technical SEO & content cluster roadmap</li>
+              <li>✓ Monthly dedicated CRO A/B experiment</li>
+              <li>✓ Custom creative direction & UGC hooks</li>
+              <li>✓ Server-Side tracking & CAPI setup</li>
+              <li>✓ Dedicated Slack channel & weekly calls</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block">Scale Your Brand</a>
+          </div>
+
+          <!-- Tier 3 -->
+          <div class="pricing-card glass-panel">
+            <div class="tier-name">Enterprise Dominance</div>
+            <p class="tier-desc">Comprehensive growth partner for market leaders requiring complete digital marketing execution.</p>
+            <div class="price-wrap">
+              <span class="currency">$</span>
+              <span class="price-val" data-monthly="8500" data-quarterly="7225">8,500</span>
+              <span class="period">/ month</span>
+            </div>
+            <ul class="pricing-features">
+              <li>✓ Unlimited ad spend management</li>
+              <li>✓ Comprehensive full-funnel CRO overhaul</li>
+              <li>✓ Full-scale organic SEO & authority outreach</li>
+              <li>✓ Lifecycle email & retention automations</li>
+              <li>✓ Dedicated CMO & Lead Data Scientist</li>
+              <li>✓ 24/7 Priority support & custom dashboards</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary btn-block">Contact Enterprise</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section faq-section">
+      <div class="container faq-container">
+        <div class="section-header text-center">
+          <span class="section-tag">Clear Answers</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item glass-panel">
+            <button class="accordion-header">
+              <span>How quickly will we see measurable results?</span>
+              <span class="icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <p>For Paid Ads (Google & Meta), optimizations and early conversion boosts typically occur within the first 14 to 21 days as machine learning algorithms calibrate. For SEO and Organic strategies, noticeable traffic compound growth typically matures within 60 to 90 days.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item glass-panel">
+            <button class="accordion-header">
+              <span>Do you require long-term contracts or lock-ins?</span>
+              <span class="icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <p>No. We operate on flexible month-to-month retainers. We believe our performance and return on ad spend should earn your business every 30 days, not an inflexible 12-month lock-in.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item glass-panel">
+            <button class="accordion-header">
+              <span>Do we keep full ownership of our ad accounts and creative assets?</span>
+              <span class="icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <p>100% yes. All ad accounts, pixel data, custom scripts, analytics tags, and creative assets remain completely your company's intellectual property. We are granted partner access only.</p>
+            </div>
+          </div>
+
+          <div class="accordion-item glass-panel">
+            <button class="accordion-header">
+              <span>What makes GrowthPulse different from standard agencies?</span>
+              <span class="icon">+</span>
+            </button>
+            <div class="accordion-content">
+              <p>We tie our reporting directly to bottom-line profit, gross margin, and actual cash collected—never deceptive vanity metrics like reach or impressions. Plus, we integrate CRO with media buying so you don't waste expensive clicks on leaking funnels.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Consultation Form -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-text">
+          <span class="section-tag">Ready to Scale?</span>
+          <h2 class="section-title">Schedule Your Free Growth Strategy Audit</h2>
+          <p>We'll analyze your current ad accounts, funnel drop-offs, and competitor organic keywords, delivering an actionable 90-day growth roadmap during our 30-minute consultation.</p>
+          
+          <div class="contact-perks">
+            <div class="perk-item">
+              <span class="perk-icon">✓</span>
+              <div>
+                <strong>Zero Pressure:</strong> Actionable insights you can implement even if we don't work together.
+              </div>
+            </div>
+            <div class="perk-item">
+              <span class="perk-icon">✓</span>
+              <div>
+                <strong>Senior Strategist Only:</strong> You speak with principal media buyers, never junior sales reps.
+              </div>
+            </div>
+            <div class="perk-item">
+              <span class="perk-icon">✓</span>
+              <div>
+                <strong>24-Hour Turnaround:</strong> Receive your customized growth plan within one business day.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper glass-panel">
+          <form id="leadForm">
+            <div class="form-group">
+              <label for="leadName">Your Full Name</label>
+              <input type="text" id="leadName" placeholder="Alex Morgan" required>
+            </div>
+            <div class="form-group">
+              <label for="leadEmail">Work Email</label>
+              <input type="email" id="leadEmail" placeholder="alex@company.com" required>
+            </div>
+            <div class="form-group">
+              <label for="leadBudget">Monthly Marketing Budget</label>
+              <select id="leadBudget" required>
+                <option value="">Select budget range...</option>
+                <option value="2k-5k">$2,000 - $5,000 / month</option>
+                <option value="5k-15k">$5,000 - $15,000 / month</option>
+                <option value="15k-50k">$15,000 - $50,000 / month</option>
+                <option value="50k+">$50,000+ / month</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="leadMessage">What is your primary revenue hurdle right now?</label>
+              <textarea id="leadMessage" rows="3" placeholder="Tell us about your conversion rates, ad spend, or current growth goals..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block btn-lg" id="leadSubmitBtn">
+              Book Strategy Session
+            </button>
+            <div id="formFeedback" class="form-feedback hidden"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a href="#hero" class="brand-logo">
+          <span class="logo-icon">⚡</span>
+          <span>Growth<span class="text-gradient">Pulse</span></span>
+        </a>
+        <p>Data-driven performance marketing agency turning ad clicks into recurring profits.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#calculator">ROI Calculator</a></li>
+          <li><a href="#case-studies">Case Studies</a></li>
+          <li><a href="#audit">Free Website Audit</a></li>
+          <li><a href="#pricing">Pricing Plans</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Digital Capabilities</h4>
+        <ul>
+          <li><a href="#services">Google Ads (PPC)</a></li>
+          <li><a href="#services">Meta Ads & TikTok</a></li>
+          <li><a href="#services">Technical SEO Strategy</a></li>
+          <li><a href="#services">Conversion Rate Optimization</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom text-center">
+      <p>&copy; 2026 GrowthPulse Performance Marketing. Built with modern semantic HTML, CSS, and vanilla JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
